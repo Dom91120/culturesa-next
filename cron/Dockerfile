@@ -10,7 +10,7 @@
 # d'où alpine >= 3.23 (3.22 s'arrête à postgresql17).
 # openssl : chiffrement du dump manuel de backup.sh (constat D1) — la libcrypto
 # est déjà là via curl, mais pas le binaire.
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk add --no-cache curl tzdata postgresql18-client openssl
 ENV TZ=Europe/Paris
 COPY crontab /etc/crontabs/root
